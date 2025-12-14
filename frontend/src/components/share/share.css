@@ -1,0 +1,98 @@
+.share {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.shareWrapper {
+    padding: 10px;
+}
+
+.shareTop {
+    display: flex;
+    align-items: center;
+}
+
+.shareProfileImg {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.shareInput {
+    border: none;
+    width: 80%;
+}
+
+.shareInput:focus {
+    outline: none;
+}
+
+.urlInputContainer {
+    margin: 10px 0;
+    padding-left: 60px;
+}
+
+.urlInput {
+    width: 80%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.shareHr {
+    margin: 20px;
+}
+
+.shareBottom {
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    background-color: #1877f2; 
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.shareButton:hover {
+    background-color: #1462c9; 
+}
+
+.shareOptions {
+    display: flex;
+    margin-left: 20px;
+}
+
+.shareOption {
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.shareIcon {
+    font-size: 18px;
+    margin-right: 3px;
+}
+
+.shareOptionText {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.shareButton {
+    border: none;
+    padding: 7px;
+    border-radius: 5px;
+    background-color: green;
+    font-weight: 500;
+    margin-right: 20px;
+    cursor: pointer;
+    color: white;
+}

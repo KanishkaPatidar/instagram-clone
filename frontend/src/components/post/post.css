@@ -1,0 +1,137 @@
+.post {
+   width: 100%;
+    border-radius: 15px; 
+    -webkit-box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08); 
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.08);
+    margin: 30px 0;
+    background-color: white;
+    overflow: hidden;
+}
+
+.postWrapper {
+    padding: 10px;
+}
+
+.postTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.postTopLeft {
+    display: flex;
+    align-items: center;
+}
+
+.postProfileImg {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.postUsername {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+.postDate {
+    font-size: 12px;
+    color: gray;
+}
+
+.postCenter {
+    margin: 20px 0;
+}
+
+.postImg {
+   width: 100%;
+    max-height: 600px;
+    object-fit: cover; 
+    display: block; 
+}
+
+.postBottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.postBottomLeft {
+    display: flex;
+    align-items: center;
+}
+
+.postLikeCounter {
+    font-size: 15px;
+}
+
+.postCommentText {
+    cursor: pointer;
+    border-bottom: 1px dashed gray;
+    font-size: 15px;
+}
+.commentsSection {
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+
+.commentItem {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.commentUser {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.commentBox {
+    display: flex;
+    margin-top: 10px;
+    align-items: center;
+}
+
+.commentInput {
+    flex: 1;
+    border: none;
+    border-bottom: 1px solid gray;
+    padding: 5px;
+}
+
+.commentInput:focus {
+    outline: none;
+    border-bottom: 2px solid blue;
+}
+
+.commentButton {
+    border: none;
+    background: none;
+    cursor: pointer;
+    color: #1877f2;
+    font-size: 20px;
+}
+
+.postMenu {
+    position: absolute;
+    top: 25px;
+    right: 0;
+    background-color: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    color: red;
+    font-weight: 500;
+    z-index: 10;
+}
+
+.postMenu:hover {
+    background-color: #f0f0f0;
+}
